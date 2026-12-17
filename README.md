@@ -7,7 +7,7 @@
 - 🤔 I’m looking for help with Front-End development
 - 💬 Ask me about my music library (https://www.last.fm/user/Lore-master)
 - 📫 How to reach me: https://sealkeen.github.io/about
-- ⚡ Fun fact: No fun facts here, but lots of them are on my telegram channel (@sharpilkin)!
+- ⚡ Fun fact: No fun facts here...
 
 SCSS bundle build (ASP.Net core repo): ```npx sass wwwroot/css/index.scss wwwroot/css/site.css```
 SCSS bundle build (static js repo): ```npx sass css/index.scss css/site.css```
